@@ -1,0 +1,8 @@
+tensorflow>=2.15
+numpy>=1.23
+matplotlib>=3.6
+scikit-learn>=1.2
+pillow>=9.0
+
+# Uncomment the line below only if you set DATASET = "emnist" in src/config.py
+# tensorflow-datasets>=4.9
